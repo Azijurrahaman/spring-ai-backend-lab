@@ -1,0 +1,4 @@
+Company Name: TechLab India
+Working Hours: Monday to Friday, 10:00 AM to 6:30 PM.
+Leave Policy: Employees get 18 paid leaves per year.
+Support Email: support@techlabindia.example

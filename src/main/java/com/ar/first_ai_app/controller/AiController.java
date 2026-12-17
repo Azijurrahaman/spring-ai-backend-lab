@@ -15,6 +15,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class AiController {
 
 
+
     private final ChatClient chatClient;
     private final OrderTools orderTools;
     private final SessionService sessionService;
@@ -48,7 +49,6 @@ public class AiController {
     public String explain(
             @RequestParam String topic,
             @RequestParam(defaultValue = "Bengali") String lang) {
-
         return chatClient.prompt()
                 .system("""
                         You are a strict Java Backend mentor.
