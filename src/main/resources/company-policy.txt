@@ -1,0 +1,5 @@
+AR Tech Solutions - Company Policy 2026:
+1. Working Hours: Office hours are from 10:00 AM to 6:30 PM, Monday to Friday. Saturday and Sunday are weekly holidays.
+2. Leave Policy: Every employee gets 18 paid annual leaves and 10 sick leaves per year. Unused leaves cannot be encashed.
+3. Work From Home (WFH): Developers are allowed 2 days of WFH per week with prior approval from their Team Lead.
+4. Notice Period: The standard notice period for resigning is 60 days.
