@@ -36,7 +36,7 @@ public class RagConfig {
         List<Document> rawDocuments = textReader.get();
 
         // 2. Split into chunks
-        TokenTextSplitter textSplitter = new TokenTextSplitter();
+        TokenTextSplitter textSplitter = TokenTextSplitter.builder().build();
         List<Document> splitDocuments = textSplitter.apply(rawDocuments);
 
         // 3. Store embeddings
